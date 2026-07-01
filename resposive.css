@@ -1,0 +1,344 @@
+/*==================================================
+ EduVerse Academy
+ Responsive Stylesheet
+===================================================*/
+
+/*================= Large Devices =================*/
+
+@media (max-width:1200px){
+
+    .container{
+
+        width:95%;
+
+    }
+
+}
+
+/*================= Tablets =================*/
+
+@media (max-width:992px){
+
+    .hero-container,
+    .about-grid,
+    .contact-grid{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+
+    }
+
+    .hero{
+
+        text-align:center;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .page-banner h1{
+
+        font-size:2.5rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:2rem;
+
+    }
+
+}
+
+/*================= Mobile Navigation =================*/
+
+@media (max-width:768px){
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+    .nav-links{
+
+        position:absolute;
+
+        top:80px;
+
+        left:-100%;
+
+        width:100%;
+
+        background:#fff;
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:30px 0;
+
+        transition:.3s;
+
+        box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+    }
+
+    .nav-links.active{
+
+        left:0;
+
+    }
+
+    .nav-links li{
+
+        margin:18px 0;
+
+    }
+
+    .hero h1{
+
+        font-size:2.4rem;
+
+    }
+
+    .page-banner{
+
+        padding:70px 20px;
+
+    }
+
+    .page-banner h1{
+
+        font-size:2rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.8rem;
+
+    }
+
+    .course-grid,
+    .feature-grid,
+    .faculty-grid,
+    .gallery-grid,
+    .testimonial-grid,
+    .stats-grid,
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .hero-buttons .btn{
+
+        width:220px;
+
+        text-align:center;
+
+    }
+
+    .cta h2{
+
+        font-size:2rem;
+
+    }
+
+    .contact-form{
+
+        padding:25px;
+
+    }
+
+}
+
+/*================= Small Mobiles =================*/
+
+@media (max-width:576px){
+
+    section{
+
+        padding:60px 0;
+
+    }
+
+    .hero h1{
+
+        font-size:2rem;
+
+    }
+
+    .hero p{
+
+        font-size:.95rem;
+
+    }
+
+    .page-banner h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .btn{
+
+        padding:12px 24px;
+
+        font-size:.95rem;
+
+    }
+
+    .course-card img{
+
+        height:200px;
+
+    }
+
+    .gallery-item img{
+
+        height:220px;
+
+    }
+
+    .faculty-card img{
+
+        height:280px;
+
+    }
+
+    .hero-stats{
+
+        gap:20px;
+
+    }
+
+    .hero-stats h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .contact-form{
+
+        padding:20px;
+
+    }
+
+    .info-box{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        align-items:center;
+
+    }
+
+    .social-icons{
+
+        justify-content:center;
+
+    }
+
+    #topBtn{
+
+        width:45px;
+
+        height:45px;
+
+        right:15px;
+
+        bottom:15px;
+
+    }
+
+}
+
+/*================= Landscape Phones =================*/
+
+@media (max-width:768px) and (orientation:landscape){
+
+    .page-banner{
+
+        padding:50px 20px;
+
+    }
+
+    .hero{
+
+        padding-top:30px;
+
+    }
+
+}
+
+/*================= Extra Small =================*/
+
+@media (max-width:400px){
+
+    .hero h1{
+
+        font-size:1.7rem;
+
+    }
+
+    .section-title h2{
+
+        font-size:1.4rem;
+
+    }
+
+    .logo{
+
+        font-size:1.5rem;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .course-content{
+
+        padding:18px;
+
+    }
+
+    .contact-form{
+
+        padding:15px;
+
+    }
+
+}
